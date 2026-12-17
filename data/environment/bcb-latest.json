@@ -1,7 +1,7 @@
 [
   {
     "schema_version": "0.1.0",
-    "id": "9950cd4c-d2fb-4f26-a558-024f1b32872e",
+    "id": "26e6600c-b006-4927-b584-d019203cf9c4",
     "entity_ref": "graph:place:BR",
     "semantic_type": "ECON_INDICATOR",
     "engine": {
@@ -25,11 +25,11 @@
     "provenance": [
       "source-registry:bcb-sgs-432"
     ],
-    "created_at": "2026-12-16T04:00:09.719790+00:00"
+    "created_at": "2026-12-17T15:30:53.252108+00:00"
   },
   {
     "schema_version": "0.1.0",
-    "id": "c9e1f026-eeee-4596-b2e3-5a977049bc0f",
+    "id": "0aaf7246-41a5-4664-a4b2-c4948e08a643",
     "entity_ref": "graph:place:BR",
     "semantic_type": "ECON_INDICATOR",
     "engine": {
@@ -53,11 +53,11 @@
     "provenance": [
       "source-registry:bcb-sgs-433"
     ],
-    "created_at": "2026-12-16T04:00:10.342297+00:00"
+    "created_at": "2026-12-17T15:30:53.522361+00:00"
   },
   {
     "schema_version": "0.1.0",
-    "id": "64fe6410-5cc3-4408-a36d-a8e4b2f4b27e",
+    "id": "5a9598eb-4d48-4cab-be7e-c8e6a196521b",
     "entity_ref": "graph:place:BR",
     "semantic_type": "ECON_INDICATOR",
     "engine": {
@@ -72,15 +72,15 @@
     },
     "value": {
       "indicator": "exchange_rate",
-      "value": 5.7868,
+      "value": 5.7691,
       "region": "BR",
       "series": 1,
-      "reference_date": "15/12/2026"
+      "reference_date": "16/12/2026"
     },
     "confidence": 0.95,
     "provenance": [
       "source-registry:bcb-sgs-1"
     ],
-    "created_at": "2026-12-16T04:00:10.968865+00:00"
+    "created_at": "2026-12-17T15:30:54.376504+00:00"
   }
 ]
