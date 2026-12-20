@@ -1,7 +1,7 @@
 [
   {
     "schema_version": "0.1.0",
-    "id": "89698c18-0f14-4113-bd3d-054b4fbcd54a",
+    "id": "53aa350b-36c0-41f4-985f-e4604eedc9ca",
     "entity_ref": "graph:place:BR",
     "semantic_type": "ECON_INDICATOR",
     "engine": {
@@ -25,11 +25,11 @@
     "provenance": [
       "source-registry:bcb-sgs-432"
     ],
-    "created_at": "2026-12-19T14:49:14.298334+00:00"
+    "created_at": "2026-12-20T14:59:07.558845+00:00"
   },
   {
     "schema_version": "0.1.0",
-    "id": "84f6e70c-25ff-4fa4-b0ea-7753e7d89820",
+    "id": "e8c8bcb9-0e41-4cc3-b513-bd1eaf13aefb",
     "entity_ref": "graph:place:BR",
     "semantic_type": "ECON_INDICATOR",
     "engine": {
@@ -53,11 +53,11 @@
     "provenance": [
       "source-registry:bcb-sgs-433"
     ],
-    "created_at": "2026-12-19T14:49:14.880341+00:00"
+    "created_at": "2026-12-20T14:59:08.266984+00:00"
   },
   {
     "schema_version": "0.1.0",
-    "id": "f35559d6-3024-4037-9e69-349cfd12241d",
+    "id": "83c1ae1e-428b-499d-9a3a-f8dda161d466",
     "entity_ref": "graph:place:BR",
     "semantic_type": "ECON_INDICATOR",
     "engine": {
@@ -81,6 +81,6 @@
     "provenance": [
       "source-registry:bcb-sgs-1"
     ],
-    "created_at": "2026-12-19T14:49:15.477924+00:00"
+    "created_at": "2026-12-20T14:59:08.940836+00:00"
   }
 ]
